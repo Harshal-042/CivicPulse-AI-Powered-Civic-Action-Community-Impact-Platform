@@ -1,0 +1,43 @@
+# Node / Angular
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/out-tsc/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Java / Maven
+target/
+backend/target/
+*.jar
+*.war
+.mvn/timing.properties
+
+# Uploads, Local DB & Logs
+uploads/
+backend/uploads/
+*.log
+*.h2.db
+
+# Environment secrets
+.env*
+!.env.example
+
+# IDE & Editor files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+*.swp
+*.swo
+
+# OS & AI tooling
+.DS_Store
+Thumbs.db
+desktop.ini
+.aistudio/
